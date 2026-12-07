@@ -1,14 +1,14 @@
 # tiny-checkers-4k
 
-English draughts (checkers) engine built to fit within 4 KiB of compressed Python.
+English draughts (checkers) engine built to fit within 4 KiB of compressed Python, submitted to make.fun bounty "The strongest checkers engine in 4 KB of Python, 1 December 2026".
 
-[![make.fun badge](https://make.fun/badge/tiny-checkers-01-run-20261201/1st)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![make.fun badge](https://make.fun/badge/tiny-checkers-01-run-20261201/2nd)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![make.fun badge](https://make.fun/badge/tiny-checkers-01-run-20261201/3rd)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/ragnarbv/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/ragnarbv/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 ## What it does
 
-Plays legal checkers moves using a bitboard representation with negamax search and a tuned evaluation function. Designed to be small enough to submit to the make.fun bounty competition.
+Plays legal checkers moves using a bitboard representation with negamax search and a tuned evaluation function. Designed to be small enough to submit to the make.fun competition.
 
 ## Engine details
 
